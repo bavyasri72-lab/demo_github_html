@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid 1</title>
+    <style>
+
+        
+     *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+            font-weight:bold;
+            font-style: italic;
+            text-transform: capitalize;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        
+        }
+        
+
+       
+        .container{
+            height:auto;
+            
+            padding: 20px;
+            border:3px solid gold;
+            display:grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(3,1fr);
+             grid-template-areas: 
+                 "g1 g2 g2 g3"
+                 "g4 g5 g6 g3"
+                 "g4 g7 g8 g8";
+            gap:15px;     
+            background-color:blanchedalmond
+            
+        }
+    
+    
+          .container div{
+            border:2px solid black;
+            padding:30px 30px;
+            transition: all 0.3s ease;
+          }
+          
+         .container div:hover{
+              transform: scale(1.07);
+              transform: translateY(-10px);
+              box-shadow: 0 15px 30px grey;
+          }
+
+    @media (max-width:325px){
+        .container{
+         
+           
+           grid-template-columns: 1fr;
+            grid-template-areas:
+            "g1"
+            "g2"
+            "g3"
+            "g4"
+            "g5"
+            "g6"
+            "g7"
+            "g8";
+           height:auto;
+        }
+       .one,.two,.three,.four,.five,.six,.seven,.eight{
+        height:200px;
+        width:100%;
+        padding:20px;
+    }
+     }
+        
+    
+    
+          
+    
+
+
+
+    #quicker{
+        color:blue;
+    } 
+
+
+
+.one{
+    grid-area:g1;
+    background-color:bisque;
+}
+.two{
+    grid-area:g2;
+    background-color:blue;
+    
+    color:white;
+}
+.three{
+    grid-area:g3;
+    background-color:lightslategray;
+}
+.four{
+    grid-area:g4;
+    background-color:sandybrown;
+}
+.five{
+    grid-area:g5;
+    background-color:lightskyblue;
+}
+.six{
+    grid-area:g6;
+    background-color:sandybrown;
+}
+.seven{
+    grid-area:g7;
+    background-color:lightcyan;
+}
+.eight{
+    grid-area:g8;
+    background-color:blueviolet;
+    color:white;
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="one">
+        <p>create and schedule content </p>
+        <p id="quicker">quicker</p>
+    </div>
+    <div class="two">
+        <p>social media 10x faster with AI</p>
+    </div>
+    <div class="three">
+        <p>schedule to social media</p>
+    </div>
+    <div class="four">
+        <p>write your content using AI</p>
+    </div>
+    <div class="five">
+        <p>manage multiple accounts and platforms  </p>
+    </div>
+     <div class="six">
+        <p>maintaining a consistent posting schedule</p>
+     </div>
+      
+     <div class="seven">
+        <p> &gt;56%</p>
+        <p>faster audience growth</p>
+     </div>
+      <div class="eight">
+        <p>grow followers with non-stop content </p>
+     </div>
+     
+</body>
+</html>

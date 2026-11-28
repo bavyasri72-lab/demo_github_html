@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid </title>
+    <style>
+         .container
+   {
+       border:2px solid yellow;
+       height:90vh;
+       display:grid;
+       grid-template-columns:150px 1fr 1fr;
+       grid-template-rows: repeat(4,1fr);
+      grid-template-areas:
+                 "g1 g1 g1" 
+                 "g2 g3 g3"
+                 "g2 g4 g5"
+                "g6 g6 g6";
+       gap:5px;
+}
+    
+        .container div{
+            border:2px solid black;
+           padding:30px 30px;
+}
+.one{
+    grid-area:g1;
+    background-color: green;
+}
+.two{
+    grid-area:g2;
+    background-color: green;
+}
+.three{
+    grid-area:g3;
+    background-color: green;
+}
+.four{
+    grid-area:g4;
+    background-color: green;
+}
+.five{
+    grid-area:g5;
+    background-color: green;
+}
+.six{
+    grid-area:g6;
+    background-color:green
+}
+    </style>
+</head>
+<body>
+ <div class="container">
+    <div class="one">
+        <h1>header</h1>
+    </div>
+    <div class="two">
+        <h1>sidebar</h1>
+    </div>
+    <div class="three">
+        <h1>content1</h1>
+    </div>
+    <div class="four">
+        <h1>content2</h1>
+    </div>
+    <div class="five">
+        <h1>content3</h1>
+    </div>
+     <div class="six">
+        <h1>footer</h1>
+     </div>
+    
+    </div>
+</body>
+</html>
